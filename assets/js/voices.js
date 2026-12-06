@@ -21,7 +21,7 @@
 (function () {
   "use strict";
 
-  var UPDATED = "2026-12-02";
+  var UPDATED = "2026-12-06";
 
   var LABEL = {
     en: { updated: "Last updated", source: "Source", why: "Why a long-horizon holder should care", empty: "No entries yet." },
@@ -31,6 +31,40 @@
 
   /* d = date of the statement (YYYY-MM-DD), t = quote, why = this site's reading */
   var VOICES = [
+    {
+      d: "2026-12-02",
+      who: { en: "Marc Benioff", ja: "マーク・ベニオフ", ko: "마크 베니오프" },
+      role: { en: "Chair, CEO and co-founder, Salesforce", ja: "Salesforce 会長兼CEO・共同創業者", ko: "세일즈포스 회장 겸 CEO, 공동 창업자" },
+      where: { en: "Q3 FY2027 earnings call", ja: "2027年度第3四半期 決算説明会", ko: "FY2027 3분기 실적 발표" },
+      url: "https://www.fool.com/earnings/call-transcripts/2026/12/03/salesforce-crm-q3-2027-earnings-call-transcript/",
+      t: {
+        en: "Bookings for AI products in Q3 were up 180% year-over-year, and Flex Credits consumed were nearly up 150% quarter-over-quarter.",
+        ja: "第3四半期のAI製品の受注は前年比180%増、消費されたFlex Creditsは前四半期比でほぼ150%増だった。",
+        ko: "3분기 AI 제품 수주는 전년 대비 180% 늘었고, 소비된 Flex Credits는 전 분기 대비 거의 150% 늘었다."
+      },
+      why: {
+        en: "Most entries here come from companies that sell chips, servers or cloud capacity. Salesforce is one step further along: it sells AI software to businesses, and Flex Credits are what customers spend when they actually use it. Usage, not just purchase, is the kind of evidence the chip makers' forecasts ultimately depend on. One quarter of fast growth from a small base proves little on its own; what matters is whether it keeps compounding.",
+        ja: "ここに並ぶ発言の多くは、チップやサーバー、クラウドの計算能力を売る会社のものです。Salesforceはその一歩先で、企業にAIソフトウェアを売っています。Flex Creditsは顧客が実際に使ったときに支払う分です。購入だけでなく利用こそ、チップメーカーの予測が最終的に頼る証拠です。小さな基盤からの1四半期の急成長だけでは多くを証明しません。大事なのは、それが積み重なり続けるかどうかです。",
+        ko: "여기 실린 발언 대부분은 칩, 서버, 클라우드 용량을 파는 회사에서 나왔습니다. 세일즈포스는 그보다 한 단계 뒤에서 기업에 AI 소프트웨어를 팝니다. Flex Credits는 고객이 실제로 사용할 때 쓰는 금액입니다. 구매가 아니라 사용이야말로 칩 업체들의 전망이 결국 기대는 증거입니다. 작은 기반에서 나온 한 분기의 빠른 성장만으로는 많은 것을 증명하지 못합니다. 중요한 것은 그것이 계속 쌓이느냐입니다."
+      }
+    },
+    {
+      d: "2026-12-01",
+      who: { en: "Mark Papermaster", ja: "マーク・ペーパーマスター", ko: "마크 페이퍼마스터" },
+      role: { en: "CTO, AMD", ja: "AMD 最高技術責任者", ko: "AMD 최고기술책임자" },
+      where: { en: "UBS Global Technology and AI Conference", ja: "UBSグローバル・テクノロジー&AIカンファレンス", ko: "UBS 글로벌 테크놀로지 & AI 콘퍼런스" },
+      url: "https://stockanalysis.com/stocks/amd/transcripts/805812-30th-annual-ubs-global-technology-and-ai-conference/",
+      t: {
+        en: "I have always used the phrase insatiable demand for more compute.",
+        ja: "私はずっと「計算能力への飽くなき需要」という言葉を使ってきた。",
+        ko: "나는 늘 '컴퓨팅에 대한 끝없는 수요'라는 표현을 써 왔다."
+      },
+      why: {
+        en: "Papermaster said this when asked whether customers had pulled back on their plans for 2028, and he said he was not seeing a dent. A seller describing demand as insatiable is what you would expect at any point in a cycle, so the phrase carries little weight by itself. It is worth keeping as a marker: if orders do slow, this is the wording to measure that against.",
+        ja: "ペーパーマスター氏は、顧客が2028年の計画を縮小したかと問われてこう述べ、影響は見えていないと答えました。売り手が需要を「飽くなき」と表現するのは、サイクルのどの時点でも予想されることで、この言葉だけではあまり重みはありません。それでも目印として残しておく価値があります。注文が鈍ったとき、比べるべきはこの言葉です。",
+        ko: "페이퍼마스터는 고객들이 2028년 계획을 줄였느냐는 질문에 이렇게 말하며 흔들림이 보이지 않는다고 답했습니다. 판매자가 수요를 '끝없다'고 표현하는 것은 사이클의 어느 시점에서든 예상되는 일이라, 이 말만으로는 무게가 크지 않습니다. 그래도 표지로 남겨 둘 가치가 있습니다. 주문이 둔화된다면 비교해야 할 것이 바로 이 표현입니다."
+      }
+    },
     {
       d: "2026-12-01",
       who: { en: "Matt Murphy", ja: "マット・マーフィー", ko: "맷 머피" },
