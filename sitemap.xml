@@ -73,6 +73,24 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://tokyokuroishi.github.io/ko/drawdown.html"/>
   </url>
   <url>
+    <loc>https://tokyokuroishi.github.io/economy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tokyokuroishi.github.io/economy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tokyokuroishi.github.io/ja/economy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tokyokuroishi.github.io/ko/economy.html"/>
+  </url>
+  <url>
+    <loc>https://tokyokuroishi.github.io/ja/economy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tokyokuroishi.github.io/economy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tokyokuroishi.github.io/ja/economy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tokyokuroishi.github.io/ko/economy.html"/>
+  </url>
+  <url>
+    <loc>https://tokyokuroishi.github.io/ko/economy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tokyokuroishi.github.io/economy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tokyokuroishi.github.io/ja/economy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tokyokuroishi.github.io/ko/economy.html"/>
+  </url>
+  <url>
     <loc>https://tokyokuroishi.github.io/equities.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://tokyokuroishi.github.io/equities.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tokyokuroishi.github.io/ja/equities.html"/>
