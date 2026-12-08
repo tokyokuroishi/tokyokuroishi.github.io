@@ -147,3 +147,20 @@ Education, tools, and general information sit outside this, which is where the
 site already sits. A paid tier that answers "what should *I* buy" does not.
 Take advice from a professional in the relevant jurisdiction before charging
 for anything that comes close.
+
+## 6. Regular content updates
+
+Two feeds change on a schedule; everything else is edited by hand.
+
+| Feed | File | Page | Rhythm |
+|---|---|---|---|
+| Executive voices | `assets/js/voices.js` | `future.html#voices` | Twice a week |
+| Economy news, explained | `assets/js/briefs.js` | `economy.html` | Twice a week, plus the day after a Fed, BOJ or Bank of Korea decision |
+
+Each file renders all three languages, so an update touches that file alone.
+The rules for an entry are written at the top of each file. For the economy
+briefs, the short version: three lines of what happened, every number from a
+linked source, a plain-language "why", a "for a long-term holder" line that is
+never a recommendation, and every key term defined in `GLOSSARY`. A brief about
+a decision that has not happened yet carries `pending: true` and is rewritten
+with the result.
