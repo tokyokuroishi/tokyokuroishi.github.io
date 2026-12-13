@@ -67,7 +67,7 @@
     },
     "bp": {
       en: ["Basis point (bp)", "One hundredth of a percentage point. A \"25 bp hike\" moves a rate from 3.75% to 4.00%."],
-      ja: ["ベーシスポイント(bp)", "0.01%のこと。「25bpの利上げ」なら3.75%が4.00%になります。"],
+      ja: ["ベーシスポイント(bp)", "0.01パーセントポイントのこと。「25bpの利上げ」なら3.75%が4.00%になります。"],
       ko: ["베이시스포인트(bp)", "0.01%포인트. \"25bp 인상\"이면 3.75%가 4.00%가 됩니다."]
     },
     "inflation": {
@@ -166,92 +166,84 @@
       d: "2026-12-09",
       tags: ["us"],
       title: {
-        en: "The Fed raised rates to 4.00–4.25%, and most officials see more hikes ahead",
-        ja: "FRBが政策金利を4.00〜4.25%に引き上げ — 多くの当局者はさらなる利上げを想定",
-        ko: "연준, 기준금리 4.00~4.25%로 인상 — 대부분의 위원은 추가 인상 전망"
+        en: "The Fed raises its target range to 4.00–4.25%",
+        ja: "米FRB、政策金利の誘導目標を4.00〜4.25%に引き上げ",
+        ko: "미 연준, 기준금리 목표 범위를 4.00~4.25%로 인상"
       },
       sum: {
         en: [
-          "The Federal Reserve raised its policy rate by a quarter point to 4.00–4.25% on 9 December, its second hike in three months, in a 12–0 vote.",
-          "Its statement said \"inflation remains elevated\" (PCE prices were up 3.8% in the year to October), and officials' median projection puts the rate at 4.6% by the end of 2027.",
-          "Higher rates reach households fast: the 30-year fixed mortgage rate was 7.21% on 3 December, up from 6.76% the week before the September hike."
+          "On 9 December, the Fed raised its target range by a quarter of a percentage point.",
+          "All 12 voting members supported the decision.",
+          "The Fed cited elevated inflation and said domestic spending remained resilient."
         ],
         ja: [
-          "FRBは12月9日、政策金利を0.25%引き上げて4.00〜4.25%としました。3か月で2回目の利上げで、投票は12対0の全会一致でした。",
-          "声明は「インフレは高止まりしている」とし(10月までの1年間のPCE物価は3.8%上昇)、当局者の見通しの中央値では2027年末の政策金利は4.6%です。",
-          "利上げはすぐ家計に届きます。米30年固定の住宅ローン金利は12月3日時点で7.21%と、9月の利上げ前の週の6.76%から上がっています。"
+          "12月9日、米連邦公開市場委員会は政策金利の誘導目標を0.25ポイント引き上げました。",
+          "投票した12人全員が賛成しました。",
+          "声明では、物価上昇率が依然として高く、米国内の支出も底堅いと説明しています。"
         ],
         ko: [
-          "연준은 12월 9일 기준금리를 0.25%p 올려 4.00~4.25%로 정했습니다. 3개월 만의 두 번째 인상이며, 표결은 12대 0 만장일치였습니다.",
-          "성명은 \"인플레이션이 여전히 높다\"고 밝혔고(10월까지 1년간 PCE 물가 3.8% 상승), 위원들의 전망 중간값은 2027년 말 기준금리를 4.6%로 봅니다.",
-          "금리 인상은 가계에 빠르게 전해집니다. 미국 30년 고정 주택담보대출 금리는 12월 3일 7.21%로, 9월 인상 전 주의 6.76%보다 올랐습니다."
+          "12월 9일 연준이 기준금리 목표 범위를 0.25%포인트 올렸습니다.",
+          "표결에 참여한 위원 12명 모두 찬성했습니다.",
+          "연준은 물가 상승률이 여전히 높고 미국 내 지출이 견조하다고 설명했습니다."
         ]
       },
       why: {
-        en: "The Fed hiked even though the US lost jobs in November, because it judged inflation the bigger risk. The decision itself was expected; what moves markets is the outlook. Each official writes down where they expect the rate to be, a chart called the dot plot, and 17 of 18 now see it higher at the end of 2027 than today. Higher expected rates make loans dearer and bonds pay more, which lowers what investors will pay today for companies' future profits.",
-        ja: "11月の米雇用は減りましたが、FRBは物価のほうが大きなリスクだと判断して利上げしました。利上げ自体は予想どおりで、市場が注目したのは先の見通しです。当局者一人ひとりが金利の予想水準を点で示す「ドット・プロット」では、18人中17人が2027年末の金利を今より高いと見ています。金利が高く続くと見られれば、借り入れは高くつき債券の利回りは上がり、企業の将来の利益に今払える値段(株価)は下がりやすくなります。",
-        ko: "11월 미국 일자리는 줄었지만, 연준은 물가가 더 큰 위험이라고 보고 금리를 올렸습니다. 인상 자체는 예상된 일이었고, 시장이 주목한 것은 앞으로의 전망입니다. 위원 각자가 예상 금리 수준을 점으로 찍는 '점도표'에서 18명 중 17명이 2027년 말 금리를 지금보다 높게 봤습니다. 금리가 높게 유지될 것으로 보이면 대출은 비싸지고 채권 수익률은 올라, 기업의 미래 이익에 지금 지불할 가격(주가)은 내려가기 쉽습니다."
+        en: "A central bank raises rates to slow spending when prices rise too fast. Higher rates make loans more expensive and make cash and bonds pay more, which lowers what investors are willing to pay today for companies' future earnings. That is why stocks often wobble around a hike.",
+        ja: "物価の上がり方が速すぎると、中央銀行は金利を上げて消費を抑えます。金利が上がるとお金を借りにくくなり、預金や債券の利回りは上がるので、企業の将来の利益に今いくら払うかという株の値段は下がりやすくなります。利上げの前後で株価が揺れやすいのはこのためです。",
+        ko: "물가가 너무 빨리 오르면 중앙은행은 금리를 올려 소비를 늦춥니다. 금리가 오르면 대출이 비싸지고 예금·채권 이자는 높아지므로, 기업의 미래 이익에 지금 얼마를 지불할지를 나타내는 주가는 내려가기 쉽습니다. 금리 인상 전후에 주가가 흔들리는 이유입니다."
       },
       hold: {
-        en: "Over a 30-year holding period you will live through several full cycles of hikes and cuts, and the dot plot has often been wrong about the next one. What you control is buying on a schedule and holding an allocation you can keep through either.",
-        ja: "30年の投資期間には、利上げと利下げのサイクルを何度も経験し、ドット・プロットの予想も外れることがよくあります。自分で決められるのは、決まったペースで買い続けることと、どちらの局面でも維持できる資産配分です。",
-        ko: "30년 보유 기간 동안 금리 인상과 인하 사이클을 여러 번 겪게 되고, 점도표의 예상도 자주 빗나갑니다. 내가 통제할 수 있는 것은 정해진 주기로 사는 것, 그리고 어느 국면에서도 유지할 수 있는 자산 배분입니다."
+        en: "Over a 30-year holding period you will live through several full cycles of hikes and cuts. Nobody times them reliably; what you control is buying on a schedule and holding an allocation you can keep through either.",
+        ja: "30年の投資期間には、利上げと利下げのサイクルを何度も経験します。そのタイミングを当て続けられる人はいません。自分で決められるのは、決まったペースで買い続けることと、どちらの局面でも維持できる資産配分です。",
+        ko: "30년 보유 기간 동안 금리 인상과 인하 사이클을 여러 번 겪게 됩니다. 그 타이밍을 꾸준히 맞히는 사람은 없습니다. 내가 통제할 수 있는 것은 정해진 주기로 사는 것, 그리고 어느 국면에서도 유지할 수 있는 자산 배분입니다."
       },
-      terms: ["policy-rate", "bp", "inflation", "dot-plot", "stagflation"],
+      terms: ["policy-rate", "bp", "inflation", "core-inflation"],
       links: [
         { href: "principles.html#time-in-market", t: { en: "Time in the market vs. timing", ja: "時間を味方にする vs タイミング", ko: "시장에 머무는 시간 vs 타이밍" } },
-        { href: "strategy.html#dca", t: { en: "Buying on a schedule", ja: "定額で積み立てる", ko: "정해진 주기로 사기" } },
-        { href: "strategy.html#allocation", t: { en: "Allocation by horizon", ja: "期間別の資産配分", ko: "기간별 자산 배분" } }
+        { href: "strategy.html#dca", t: { en: "Buying on a schedule", ja: "定額で積み立てる", ko: "정해진 주기로 사기" } }
       ],
       src: [
-        { n: "Federal Reserve statement (9 Dec 2026)", u: "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" },
-        { n: "StockTitan (9 Dec 2026)", u: "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026" }
+        { n: "Federal Reserve (9 Dec 2026)", u: "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" }
       ]
     },
     {
       d: "2026-12-08",
       tags: ["jp"],
       title: {
-        en: "Japan's economy shrank more than first thought in July–September",
-        ja: "日本の7〜9月期GDP、速報より大きなマイナスに改定",
-        ko: "일본 3분기 GDP, 속보치보다 더 큰 마이너스로 수정"
+        en: "Japan revises its third-quarter GDP down",
+        ja: "日本の7〜9月期GDP、年率0.8%減に下方修正",
+        ko: "일본 3분기 GDP, 연율 0.8% 감소로 하향 수정"
       },
       sum: {
         en: [
-          "Revised data on 8 December showed Japan's GDP fell at a 0.8% annualized rate in July–September, worse than the first estimate of a 0.1% fall.",
-          "Weaker exports did most of the damage; business investment rose 1.8% on the quarter while household consumption slipped 0.2%.",
-          "Markets still treat a Bank of Japan hike from 1.25% to 1.5% next week as close to certain, even as real wages grew only 0.9% in October, the slowest since January."
+          "Japan initially reported an annualized decline of 0.1% for July through September.",
+          "On 8 December, it revised the decline to 0.8% at an annual rate.",
+          "New data replaced early estimates of inventories, public investment and housing."
         ],
         ja: [
-          "12月8日発表の改定値で、日本の7〜9月期GDPは年率0.8%減となり、速報値の0.1%減から下方修正されました。",
-          "主な原因は輸出の弱さです。設備投資は前期比1.8%増えた一方、個人消費は0.2%減りました。",
-          "それでも市場は、来週の日銀会合で政策金利が1.25%から1.5%へ引き上げられるのはほぼ確実と見ています。10月の実質賃金の伸びは前年比0.9%と、1月以来の低さでした。"
+          "日本の7〜9月期の国内総生産（GDP）は、速報では前期比年率0.1%減でした。",
+          "12月8日の改定で、減少幅が年率0.8%に広がりました。",
+          "民間在庫や公共投資、住宅投資の仮の推計値が新しいデータに置き換わりました。"
         ],
         ko: [
-          "12월 8일 발표된 수정치에서 일본의 3분기(7~9월) GDP는 연율 0.8% 감소로, 속보치 0.1% 감소보다 하향 조정됐습니다.",
-          "주된 원인은 수출 부진입니다. 설비투자는 전 분기보다 1.8% 늘었지만 개인소비는 0.2% 줄었습니다.",
-          "그래도 시장은 다음 주 일본은행이 기준금리를 1.25%에서 1.5%로 올리는 것을 거의 확실하게 봅니다. 10월 실질임금 상승률은 전년 대비 0.9%로 1월 이후 가장 낮았습니다."
+          "일본의 7~9월 국내총생산(GDP) 속보치는 전 분기 대비 연율 0.1% 감소였습니다.",
+          "12월 8일 발표된 수정치에서는 감소 폭이 연율 0.8%로 커졌습니다.",
+          "민간 재고, 공공 투자, 주택 투자에 관한 새 자료가 반영됐습니다."
         ]
       },
       why: {
-        en: "\"Annualized\" means the quarter's change stretched to a full year: a 0.2% fall in one quarter is roughly a 0.8% yearly pace. Normally a shrinking economy argues for lower rates. The Bank of Japan is expected to hike anyway because it is more worried about prices, and because a weak yen makes imports, especially energy, more expensive. With the Fed also raising rates, the gap between US and Japanese rates that pulls money out of the yen has not closed.",
-        ja: "「年率」とは、1四半期の変化が1年続いたと仮定した数字です。1四半期で0.2%減なら、年率ではおよそ0.8%減になります。普通は景気が縮めば利下げの理由になりますが、日銀は物価の上振れをより警戒しており、円安でエネルギーなどの輸入品が高くなっていることもあって、それでも利上げすると見られています。FRBも利上げしたため、円からお金を引き離す日米の金利差は縮まっていません。",
-        ko: "'연율'은 한 분기의 변화가 1년 내내 이어졌다고 가정한 숫자입니다. 한 분기에 0.2% 줄었다면 연율로는 약 0.8% 감소입니다. 보통 경기가 줄어들면 금리 인하 이유가 되지만, 일본은행은 물가 상승을 더 경계하고 있고 엔화 약세로 에너지 등 수입품이 비싸진 점도 있어 그래도 금리를 올릴 것으로 보입니다. 연준도 금리를 올렸기 때문에, 돈을 엔화에서 빠져나가게 하는 미·일 금리 차는 좁혀지지 않았습니다."
+        en: "An annualized figure shows what would happen if the same quarterly pace continued for a year. A revision changes our estimate of the past quarter.",
+        ja: "年率は、同じ四半期の変化が1年続いたと仮定した数字です。今回変わったのは、すでに終わった四半期の推計です。",
+        ko: "연율은 한 분기의 변화 속도가 1년간 이어진다고 가정한 수치입니다. 이번에 달라진 것은 이미 지난 분기에 대한 추정치입니다."
       },
       hold: {
-        en: "One quarter's GDP is a rough first draft. This one was revised from -0.1% to -0.8% within weeks. Stock markets and the economy also rarely move in step. For a decade-long holder, a single GDP print is information, not a signal to act on.",
-        ja: "1四半期のGDPは大まかな下書きにすぎず、今回も数週間で-0.1%から-0.8%へ改定されました。株式市場と景気が同じ動きをすることもまれです。10年以上持つ投資家にとって、1回のGDP統計は知っておく情報であって、行動の合図ではありません。",
-        ko: "한 분기의 GDP는 대략적인 초안일 뿐이며, 이번에도 몇 주 만에 -0.1%에서 -0.8%로 수정됐습니다. 주식시장과 경기가 같은 방향으로 움직이는 경우도 드뭅니다. 10년 이상 보유하는 투자자에게 GDP 발표 한 번은 알아둘 정보이지, 행동할 신호가 아닙니다."
+        en: "Compare the source of the change with the businesses you own. An inventory correction and a lasting drop in customer orders can have different effects on earnings.",
+        ja: "在庫を一時的に減らした場合と、顧客からの注文が長期にわたって減った場合では、企業の利益への影響が違います。保有企業の決算でも区別して読めます。",
+        ko: "일시적인 재고 조정과 장기적인 주문 감소는 기업 이익에 미치는 영향이 다릅니다. 보유 기업의 실적을 볼 때도 둘을 구분해 보세요."
       },
-      terms: ["gdp", "policy-rate", "real-wage", "fx"],
-      links: [
-        { href: "markets.html#japan", t: { en: "Japan's market history", ja: "日本市場の歴史", ko: "일본 시장의 역사" } },
-        { href: "markets.html#currency", t: { en: "Holding US stocks in yen or won", ja: "円やウォンで米国株を持つということ", ko: "엔화·원화로 미국 주식을 보유한다는 것" } },
-        { href: "principles.html#behavior", t: { en: "The behavior gap", ja: "行動のギャップ", ko: "행동 격차" } }
-      ],
-      src: [
-        { n: "Reuters via Investing.com (8 Dec 2026)", u: "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194" }
-      ]
+      terms: [],
+      links: [{ href: "markets.html#japan", t: { en: "Japan", ja: "日本市場", ko: "일본 시장" } }],
+      src: [{ n: "Reuters (8 Dec 2026)", u: "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194" }]
     },
     {
       d: "2026-12-04",

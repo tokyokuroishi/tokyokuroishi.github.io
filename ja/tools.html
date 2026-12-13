@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>複利計算機 — Long Horizon</title>
-  <meta name="description" content="円・ドル・ウォンで10〜40年の毎月積立をシミュレーション:将来の評価額、目標額から逆算した必要積立額、年ごとのグラフとマイルストーン表。">
+  <meta name="description" content="円・ドル・ウォンで5〜40年の積立をシミュレーション。目標額から毎月の積立額を逆算し、手数料やインフレの影響を比較できます。年ごとの試算はCSVで保存できます。">
   <link rel="canonical" href="https://tokyokuroishi.github.io/ja/tools.html">
   <link rel="alternate" hreflang="en" href="https://tokyokuroishi.github.io/tools.html">
   <link rel="alternate" hreflang="ja" href="https://tokyokuroishi.github.io/ja/tools.html">
@@ -13,22 +13,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Long Horizon">
   <meta property="og:title" content="複利計算機 — Long Horizon">
-  <meta property="og:description" content="円・ドル・ウォンで10〜40年の毎月積立をシミュレーション:将来の評価額、目標額から逆算した必要積立額、年ごとのグラフとマイルストーン表。">
+  <meta property="og:description" content="円・ドル・ウォンで5〜40年の積立をシミュレーション。目標額から毎月の積立額を逆算し、手数料やインフレの影響を比較できます。年ごとの試算はCSVで保存できます。">
   <meta property="og:url" content="https://tokyokuroishi.github.io/ja/tools.html">
-  <meta property="og:image" content="https://tokyokuroishi.github.io/assets/og.png">
+  <meta property="og:image" content="https://tokyokuroishi.github.io/assets/og-chart.png">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%232a78d6%22/%3E%3Cpath d=%22M7 22 L13 15 L18 18 L25 9%22 stroke=%22%23fff%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="../assets/rising-chart.svg">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/site.js"></script>
   <script src="../assets/js/analytics.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "複利計算機 — Long Horizon", "url": "https://tokyokuroishi.github.io/ja/tools.html", "inLanguage": "ja"}</script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="container">
     <nav class="nav" aria-label="メイン">
-      <a class="brand" href="index.html"><span class="brand-mark">LH</span> Long Horizon</a>
+      <a class="brand" href="index.html"><img class="brand-logo" src="../assets/rising-chart.svg" width="32" height="32" alt=""> Long Horizon</a>
       <ul class="nav-links">
         <li class="nav-sec">はじめに</li>
         <li><a href="start.html">はじめ方</a></li>
@@ -219,6 +220,8 @@
             <tbody id="calc-table-body"></tbody>
           </table>
         </div>
+        <p class="mt-2">同じ積立額で年間コストがある場合の最終評価額の減少分（複利効果の差を含む） <strong id="cost-impact"></strong></p>
+        <button type="button" class="export" id="export-yearly">年ごとの試算をCSVで保存</button>
         <p class="small mt-2">
           「運用益」の列が「積立総額」を追い越すのは、たいてい2つ目の10年のどこかです —
           ポートフォリオがあなたより稼ぎ始める交差点。その交差点こそ

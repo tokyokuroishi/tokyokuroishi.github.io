@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>복리 계산기 — Long Horizon</title>
-  <meta name="description" content="원·달러·엔으로 10~40년 월 적립을 시뮬레이션: 미래 평가액, 목표 금액에서 역산한 필요 적립액, 연도별 그래프와 마일스톤 표.">
+  <meta name="description" content="원·달러·엔으로 5~40년 적립 결과와 목표 금액에 필요한 월 납입액을 계산하세요. 수수료와 물가의 영향을 비교하고 연도별 결과를 CSV로 저장할 수 있습니다.">
   <link rel="canonical" href="https://tokyokuroishi.github.io/ko/tools.html">
   <link rel="alternate" hreflang="en" href="https://tokyokuroishi.github.io/tools.html">
   <link rel="alternate" hreflang="ja" href="https://tokyokuroishi.github.io/ja/tools.html">
@@ -13,22 +13,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Long Horizon">
   <meta property="og:title" content="복리 계산기 — Long Horizon">
-  <meta property="og:description" content="원·달러·엔으로 10~40년 월 적립을 시뮬레이션: 미래 평가액, 목표 금액에서 역산한 필요 적립액, 연도별 그래프와 마일스톤 표.">
+  <meta property="og:description" content="원·달러·엔으로 5~40년 적립 결과와 목표 금액에 필요한 월 납입액을 계산하세요. 수수료와 물가의 영향을 비교하고 연도별 결과를 CSV로 저장할 수 있습니다.">
   <meta property="og:url" content="https://tokyokuroishi.github.io/ko/tools.html">
-  <meta property="og:image" content="https://tokyokuroishi.github.io/assets/og.png">
+  <meta property="og:image" content="https://tokyokuroishi.github.io/assets/og-chart.png">
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%232a78d6%22/%3E%3Cpath d=%22M7 22 L13 15 L18 18 L25 9%22 stroke=%22%23fff%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="../assets/rising-chart.svg">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/site.js"></script>
   <script src="../assets/js/analytics.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "복리 계산기 — Long Horizon", "url": "https://tokyokuroishi.github.io/ko/tools.html", "inLanguage": "ko"}</script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="container">
     <nav class="nav" aria-label="메인">
-      <a class="brand" href="index.html"><span class="brand-mark">LH</span> Long Horizon</a>
+      <a class="brand" href="index.html"><img class="brand-logo" src="../assets/rising-chart.svg" width="32" height="32" alt=""> Long Horizon</a>
       <ul class="nav-links">
         <li class="nav-sec">시작</li>
         <li><a href="start.html">시작하기</a></li>
@@ -219,6 +220,8 @@
             <tbody id="calc-table-body"></tbody>
           </table>
         </div>
+        <p class="mt-2">동일한 납입액에서 연간 비용으로 줄어드는 최종 평가액(복리 효과 차이 포함) <strong id="cost-impact"></strong></p>
+        <button type="button" class="export" id="export-yearly">연도별 결과 CSV 저장</button>
         <p class="small mt-2">
           '운용 수익' 열이 '누적 납입액'을 추월하는 것은 대개 두 번째 10년의 어딘가입니다 —
           포트폴리오가 당신보다 많이 벌기 시작하는 교차점. 그 교차점이야말로
