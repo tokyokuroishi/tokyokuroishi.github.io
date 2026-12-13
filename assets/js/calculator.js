@@ -543,7 +543,7 @@
   /* ---------- orchestration ---------- */
 
   function fmtRate(r) {
-    return (r * 100).toFixed(1).replace(/\.0$/, "");
+    return String(Number((r * 100).toFixed(2)));
   }
 
   function recalc() {
@@ -578,6 +578,33 @@
     renderComparison(p);
     renderChart(points);
     renderTable(points);
+
+    // Keep deposits identical even when a goal was used to solve for them.
+    var feeFree = finalValueAt(p, p.gross, mode === "goal" ? need : p.monthly);
+    document.getElementById("cost-impact").textContent = fmtFull(Math.max(0, feeFree - last.value));
+    document.getElementById("export-yearly").onclick = function () {
+      exportYears(points, p);
+    };
+  }
+
+  function exportYears(points, p) {
+    var headers = {
+      en: "Year,Currency,Contributed,Gain,Value,Inflation-adjusted value",
+      ja: "経過年数,通貨,積立総額,運用益,評価額,現在価値",
+      ko: "경과 연수,통화,납입 총액,운용 수익,평가액,현재 가치"
+    };
+    var lines = [headers[document.documentElement.lang] || headers.en];
+    points.forEach(function (d) {
+      var real = d.value / Math.pow(1 + p.inflation, d.year);
+      lines.push([d.year, currency(), Math.round(d.contributed),
+        Math.round(d.value - d.contributed), Math.round(d.value), Math.round(real)].join(","));
+    });
+    var file = new Blob(["\uFEFF" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
+    var link = document.createElement("a");
+    link.href = URL.createObjectURL(file);
+    link.download = "long-horizon-" + currency() + "-" + p.years + "y.csv";
+    link.click();
+    setTimeout(function () { URL.revokeObjectURL(link.href); }, 1000);
   }
 
   function setMode(next) {
