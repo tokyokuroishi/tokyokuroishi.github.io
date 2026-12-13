@@ -27,7 +27,7 @@
 (function () {
   "use strict";
 
-  var UPDATED = "2026-12-08";
+  var UPDATED = "2026-12-09";
 
   var LABEL = {
     en: {
@@ -153,29 +153,28 @@
 
   var BRIEFS = [
     {
-      d: "2026-12-08",
+      d: "2026-12-09",
       tags: ["us"],
-      pending: true,
       title: {
-        en: "The Fed is expected to raise rates on 9 December",
-        ja: "米FRB、12月9日に利上げの見通し",
-        ko: "미국 연준, 12월 9일 금리 인상 전망"
+        en: "The Fed raises its target range to 4.00–4.25%",
+        ja: "米FRB、政策金利の誘導目標を4.00〜4.25%に引き上げ",
+        ko: "미 연준, 기준금리 목표 범위를 4.00~4.25%로 인상"
       },
       sum: {
         en: [
-          "The Federal Reserve meets on 8–9 December, and a quarter-point hike from 3.75–4.00% to 4.00–4.25% is widely expected.",
-          "The reason is inflation: US consumer prices rose 0.4% in October alone, and core prices have risen at a 3.7% annualized pace over three months.",
-          "Two officials already voted for a hike in October, and Governor Waller has said a half-point move is \"probably necessary\"."
+          "On 9 December, the Fed raised its target range by a quarter of a percentage point.",
+          "All 12 voting members supported the decision.",
+          "The Fed cited elevated inflation and said domestic spending remained resilient."
         ],
         ja: [
-          "FRBは12月8〜9日に会合を開き、政策金利を3.75〜4.00%から4.00〜4.25%へ0.25%引き上げるとの見方が大勢です。",
-          "理由はインフレです。米国の消費者物価は10月だけで0.4%上昇し、コア物価は直近3か月で年率3.7%のペースで上がっています。",
-          "10月の会合でもすでに2人が利上げを主張し、ウォラー理事は0.5%の利上げが「おそらく必要」と発言しています。"
+          "12月9日、米連邦公開市場委員会は政策金利の誘導目標を0.25ポイント引き上げました。",
+          "投票した12人全員が賛成しました。",
+          "声明では、物価上昇率が依然として高く、米国内の支出も底堅いと説明しています。"
         ],
         ko: [
-          "연준은 12월 8~9일 회의를 열며, 기준금리를 3.75~4.00%에서 4.00~4.25%로 0.25%p 올릴 것이라는 전망이 우세합니다.",
-          "이유는 물가입니다. 미국 소비자물가는 10월 한 달에만 0.4% 올랐고, 근원 물가는 최근 3개월간 연율 3.7% 속도로 올랐습니다.",
-          "10월 회의에서 이미 2명이 인상을 주장했고, 월러 이사는 0.5%p 인상이 \"아마도 필요하다\"고 말했습니다."
+          "12월 9일 연준이 기준금리 목표 범위를 0.25%포인트 올렸습니다.",
+          "표결에 참여한 위원 12명 모두 찬성했습니다.",
+          "연준은 물가 상승률이 여전히 높고 미국 내 지출이 견조하다고 설명했습니다."
         ]
       },
       why: {
@@ -194,8 +193,47 @@
         { href: "strategy.html#dca", t: { en: "Buying on a schedule", ja: "定額で積み立てる", ko: "정해진 주기로 사기" } }
       ],
       src: [
-        { n: "Chase (2 Dec 2026)", u: "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting" }
+        { n: "Federal Reserve (9 Dec 2026)", u: "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" }
       ]
+    },
+    {
+      d: "2026-12-08",
+      tags: ["jp"],
+      title: {
+        en: "Japan revises its third-quarter GDP down",
+        ja: "日本の7〜9月期GDP、年率0.8%減に下方修正",
+        ko: "일본 3분기 GDP, 연율 0.8% 감소로 하향 수정"
+      },
+      sum: {
+        en: [
+          "Japan initially reported an annualized decline of 0.1% for July through September.",
+          "On 8 December, it revised the decline to 0.8% at an annual rate.",
+          "New data replaced early estimates of inventories, public investment and housing."
+        ],
+        ja: [
+          "日本の7〜9月期の国内総生産（GDP）は、速報では前期比年率0.1%減でした。",
+          "12月8日の改定で、減少幅が年率0.8%に広がりました。",
+          "民間在庫や公共投資、住宅投資の仮の推計値が新しいデータに置き換わりました。"
+        ],
+        ko: [
+          "일본의 7~9월 국내총생산(GDP) 속보치는 전 분기 대비 연율 0.1% 감소였습니다.",
+          "12월 8일 발표된 수정치에서는 감소 폭이 연율 0.8%로 커졌습니다.",
+          "민간 재고, 공공 투자, 주택 투자에 관한 새 자료가 반영됐습니다."
+        ]
+      },
+      why: {
+        en: "An annualized figure shows what would happen if the same quarterly pace continued for a year. A revision changes our estimate of the past quarter.",
+        ja: "年率は、同じ四半期の変化が1年続いたと仮定した数字です。今回変わったのは、すでに終わった四半期の推計です。",
+        ko: "연율은 한 분기의 변화 속도가 1년간 이어진다고 가정한 수치입니다. 이번에 달라진 것은 이미 지난 분기에 대한 추정치입니다."
+      },
+      hold: {
+        en: "Compare the source of the change with the businesses you own. An inventory correction and a lasting drop in customer orders can have different effects on earnings.",
+        ja: "在庫を一時的に減らした場合と、顧客からの注文が長期にわたって減った場合では、企業の利益への影響が違います。保有企業の決算でも区別して読めます。",
+        ko: "일시적인 재고 조정과 장기적인 주문 감소는 기업 이익에 미치는 영향이 다릅니다. 보유 기업의 실적을 볼 때도 둘을 구분해 보세요."
+      },
+      terms: [],
+      links: [{ href: "markets.html#jp", t: { en: "Japan", ja: "日本市場", ko: "일본 시장" } }],
+      src: [{ n: "Reuters (8 Dec 2026)", u: "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194" }]
     },
     {
       d: "2026-12-04",
