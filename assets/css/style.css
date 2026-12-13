@@ -1162,3 +1162,18 @@ html { scroll-padding-top: 84px; }
 }
 .series span + span::before { border-top: 3px dashed var(--series-2); }
 .history summary { color: var(--accent); cursor: pointer; }
+@media (max-width: 420px) {
+  .site-header .container { padding-inline: 10px; }
+  .nav { gap: 4px; }
+  .theme-toggle, .nav-burger { width: 36px; height: 40px; }
+  .lang-switch a { padding: 6px 5px; }
+  .nav-links a { padding-block: 10px; }
+  .history { padding: 14px; }
+  .periods { gap: 8px; }
+  .periods button { padding-inline: 10px; }
+  .hf-value, .stat-value { overflow-wrap: anywhere; }
+}
+@media (max-width: 375px) {
+  .brand { font-size: 0; gap: 0; }
+  .brand-mark { font-size: 0; }
+}
