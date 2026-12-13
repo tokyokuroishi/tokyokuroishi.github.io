@@ -67,7 +67,7 @@
     },
     "bp": {
       en: ["Basis point (bp)", "One hundredth of a percentage point. A \"25 bp hike\" moves a rate from 3.75% to 4.00%."],
-      ja: ["ベーシスポイント(bp)", "0.01%のこと。「25bpの利上げ」なら3.75%が4.00%になります。"],
+      ja: ["ベーシスポイント(bp)", "0.01パーセントポイントのこと。「25bpの利上げ」なら3.75%が4.00%になります。"],
       ko: ["베이시스포인트(bp)", "0.01%포인트. \"25bp 인상\"이면 3.75%가 4.00%가 됩니다."]
     },
     "inflation": {
@@ -232,7 +232,7 @@
         ko: "일시적인 재고 조정과 장기적인 주문 감소는 기업 이익에 미치는 영향이 다릅니다. 보유 기업의 실적을 볼 때도 둘을 구분해 보세요."
       },
       terms: [],
-      links: [{ href: "markets.html#jp", t: { en: "Japan", ja: "日本市場", ko: "일본 시장" } }],
+      links: [{ href: "markets.html#japan", t: { en: "Japan", ja: "日本市場", ko: "일본 시장" } }],
       src: [{ n: "Reuters (8 Dec 2026)", u: "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194" }]
     },
     {

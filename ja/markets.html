@@ -83,6 +83,38 @@
     </div>
   </section>
 
+  <section class="section" id="chart">
+    <div class="container">
+      <span class="kicker">株価と指数の比較</span>
+      <h2>投資を始める年でどう変わる？</h2>
+      <div class="card history">
+        <div class="periods" role="group" aria-label="年">
+          <button type="button" data-span="5" aria-pressed="false">5年</button>
+          <button type="button" data-span="10" aria-pressed="false">10年</button>
+          <button type="button" data-span="20" aria-pressed="true">20年</button>
+        </div>
+        <div class="series" aria-live="polite">
+          <span>バークシャー・ハサウェイの株価 <b></b></span>
+          <span>S&amp;P 500（配当再投資込み） <b></b></span>
+        </div>
+        <svg aria-hidden="true"></svg>
+        <details>
+          <summary>年末の数値を表で見る</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>年末</th><th>バークシャー・ハサウェイの株価</th><th>S&amp;P 500（配当再投資込み）</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+      <p class="small mt-2">開始年末を100とし、米ドル建ての年間騰落率（公表時に丸めた数値）を複利でつないだ概算です。税金・手数料は考慮していません。個別株と市場全体の値動きは大きく異なることがあります。過去の成績は将来の成果を保証しません。</p>
+      <p class="small">出典 · <a href="https://www.berkshirehathaway.com/2025ar/2025ar.pdf">バークシャー・ハサウェイ 2025年年次報告書</a></p>
+      <!-- FX:start -->
+      <!-- FX:end -->
+    </div>
+  </section>
+
   <section class="section" id="us">
     <div class="container">
       <span class="chip chip-us"><span class="chip-dot"></span>米国</span>
@@ -457,5 +489,6 @@
 
 <script src="../assets/js/daily-quote.js"></script>
 <script src="../assets/js/affiliate.js"></script>
+<script src="../assets/js/history.js"></script>
 </body>
 </html>

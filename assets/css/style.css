@@ -1148,3 +1148,17 @@ html { scroll-padding-top: 84px; }
   html { scroll-behavior: auto; }
   .path-step:hover { transform: none; }
 }
+.history svg { width: 100%; display: block; margin: 14px 0; fill: var(--ink-2); font-size: 12px; }
+.periods, .series { display: flex; gap: 8px 20px; flex-wrap: wrap; }
+.periods button, .export {
+  background: var(--surface); color: var(--accent); border: 1px solid var(--hairline);
+  border-radius: 6px; padding: 9px 14px; font: inherit; cursor: pointer;
+}
+.periods [aria-pressed="true"] { background: var(--accent); color: var(--page); }
+.series { margin-top: 18px; font-size: .92rem; }
+.series span::before {
+  content: ""; display: inline-block; margin-right: 8px; vertical-align: middle;
+  width: 24px; border-top: 3px solid var(--accent);
+}
+.series span + span::before { border-top: 3px dashed var(--series-2); }
+.history summary { color: var(--accent); cursor: pointer; }

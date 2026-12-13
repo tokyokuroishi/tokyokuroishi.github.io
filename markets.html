@@ -80,6 +80,38 @@
     </div>
   </section>
 
+  <section class="section" id="chart">
+    <div class="container">
+      <span class="kicker">Stock and index returns</span>
+      <h2>How much does the starting year matter?</h2>
+      <div class="card history">
+        <div class="periods" role="group" aria-label="Years">
+          <button type="button" data-span="5" aria-pressed="false">5 Years</button>
+          <button type="button" data-span="10" aria-pressed="false">10 Years</button>
+          <button type="button" data-span="20" aria-pressed="true">20 Years</button>
+        </div>
+        <div class="series" aria-live="polite">
+          <span>Berkshire Hathaway share price <b></b></span>
+          <span>S&amp;P 500 with dividends reinvested <b></b></span>
+        </div>
+        <svg aria-hidden="true"></svg>
+        <details>
+          <summary>Year-end values</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Year</th><th>Berkshire Hathaway share price</th><th>S&amp;P 500 with dividends reinvested</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+      <p class="small mt-2">Each series starts at 100. Figures compound rounded annual changes in USD, before taxes and fees. A single company can diverge sharply from the wider market. Past returns do not predict future results.</p>
+      <p class="small">Source · <a href="https://www.berkshirehathaway.com/2025ar/2025ar.pdf">Berkshire Hathaway 2025 annual report</a></p>
+      <!-- FX:start -->
+      <!-- FX:end -->
+    </div>
+  </section>
+
   <section class="section" id="us">
     <div class="container">
       <span class="chip chip-us"><span class="chip-dot"></span>United States</span>
@@ -474,5 +506,6 @@
 
 <script src="assets/js/daily-quote.js"></script>
 <script src="assets/js/affiliate.js"></script>
+<script src="assets/js/history.js"></script>
 </body>
 </html>

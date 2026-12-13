@@ -83,6 +83,38 @@
     </div>
   </section>
 
+  <section class="section" id="chart">
+    <div class="container">
+      <span class="kicker">주가와 지수 비교</span>
+      <h2>투자 시작 연도에 따라 결과가 어떻게 달라질까요?</h2>
+      <div class="card history">
+        <div class="periods" role="group" aria-label="년">
+          <button type="button" data-span="5" aria-pressed="false">5년</button>
+          <button type="button" data-span="10" aria-pressed="false">10년</button>
+          <button type="button" data-span="20" aria-pressed="true">20년</button>
+        </div>
+        <div class="series" aria-live="polite">
+          <span>버크셔 해서웨이 주가 <b></b></span>
+          <span>S&amp;P 500 배당 재투자 포함 <b></b></span>
+        </div>
+        <svg aria-hidden="true"></svg>
+        <details>
+          <summary>연말 수치 표로 보기</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>연말</th><th>버크셔 해서웨이 주가</th><th>S&amp;P 500 배당 재투자 포함</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+      <p class="small mt-2">시작 연도 말을 100으로 두고 반올림된 달러 기준 연간 등락률을 복리로 누적한 근삿값입니다. 세금과 수수료는 제외했습니다. 개별 주식은 시장 전체와 크게 다르게 움직일 수 있으며 과거 실적이 미래 수익을 보장하지 않습니다.</p>
+      <p class="small">출처 · <a href="https://www.berkshirehathaway.com/2025ar/2025ar.pdf">버크셔 해서웨이 2025년 연차 보고서</a></p>
+      <!-- FX:start -->
+      <!-- FX:end -->
+    </div>
+  </section>
+
   <section class="section" id="us">
     <div class="container">
       <span class="chip chip-us"><span class="chip-dot"></span>미국</span>
@@ -456,5 +488,6 @@
 
 <script src="../assets/js/daily-quote.js"></script>
 <script src="../assets/js/affiliate.js"></script>
+<script src="../assets/js/history.js"></script>
 </body>
 </html>
