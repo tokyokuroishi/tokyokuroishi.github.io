@@ -233,7 +233,7 @@
       },
       terms: [],
       links: [{ href: "markets.html#japan", t: { en: "Japan", ja: "日本市場", ko: "일본 시장" } }],
-      src: [{ n: "Reuters (8 Dec 2026)", u: "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194" }]
+      src: [{ n: "Reuters via Investing.com (8 Dec 2026)", u: "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194" }]
     },
     {
       d: "2026-12-04",
