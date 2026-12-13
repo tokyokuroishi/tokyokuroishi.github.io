@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Markets — Long Horizon</title>
-  <meta name="description" content="What a 10–30 year investor should know about the US, Japanese, and Korean stock markets — indexes, history, currency effects, the lessons each teaches — plus a short look at emerging markets from China to Malaysia.">
+  <meta name="description" content="Explore US, Japanese and Korean equity markets, compare Berkshire shares with the S&amp;P 500 over 5, 10 or 20 years and check historical dollar exchange rates.">
   <link rel="canonical" href="https://tokyokuroishi.github.io/markets.html">
   <link rel="alternate" hreflang="en" href="https://tokyokuroishi.github.io/markets.html">
   <link rel="alternate" hreflang="ja" href="https://tokyokuroishi.github.io/ja/markets.html">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Long Horizon">
   <meta property="og:title" content="Markets — Long Horizon">
-  <meta property="og:description" content="What a 10–30 year investor should know about the US, Japanese, and Korean stock markets — indexes, history, currency effects, the lessons each teaches — plus a short look at emerging markets from China to Malaysia.">
+  <meta property="og:description" content="Explore US, Japanese and Korean equity markets, compare Berkshire shares with the S&amp;P 500 over 5, 10 or 20 years and check historical dollar exchange rates.">
   <meta property="og:url" content="https://tokyokuroishi.github.io/markets.html">
   <meta property="og:image" content="https://tokyokuroishi.github.io/assets/og.png">
   <meta property="og:locale" content="en_US">
@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/site.js"></script>
   <script src="assets/js/analytics.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Markets — Long Horizon", "url": "https://tokyokuroishi.github.io/markets.html", "inLanguage": "en"}</script>
 </head>
 <body>
 
@@ -77,6 +78,52 @@
         <blockquote><p class="q-text">"In the short run, the market is a voting machine, but in the long run, it is a weighing machine."</p></blockquote>
         <figcaption>— Benjamin Graham</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="section" id="chart">
+    <div class="container">
+      <span class="kicker">Stock and index returns</span>
+      <h2>How much does the starting year matter?</h2>
+      <div class="card history">
+        <div class="periods" role="group" aria-label="Years">
+          <button type="button" data-span="5" aria-pressed="false">5 Years</button>
+          <button type="button" data-span="10" aria-pressed="false">10 Years</button>
+          <button type="button" data-span="20" aria-pressed="true">20 Years</button>
+        </div>
+        <div class="series" aria-live="polite">
+          <span>Berkshire Hathaway share price <b></b></span>
+          <span>S&amp;P 500 with dividends reinvested <b></b></span>
+        </div>
+        <svg aria-hidden="true"></svg>
+        <details>
+          <summary>Year-end values</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Year</th><th>Berkshire Hathaway share price</th><th>S&amp;P 500 with dividends reinvested</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+      <p class="small mt-2">Each series starts at 100. Figures compound rounded annual changes in USD, before taxes and fees. A single company can diverge sharply from the wider market. Past returns do not predict future results.</p>
+      <p class="small">Source · <a href="https://www.berkshirehathaway.com/2025ar/2025ar.pdf">Berkshire Hathaway 2025 annual report</a></p>
+      <!-- FX:start -->
+      <h3 class="mt-3">Exchange rates per US dollar</h3>
+      <p class="small">Released · 2026-12-07 · <a href="https://www.federalreserve.gov/releases/h10/current/">Federal Reserve H.10</a></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Observation</th><th>JPY</th><th>KRW</th></tr></thead>
+          <tbody>
+            <tr><td>2026-12-04</td><td>160.55</td><td>1,317.46</td></tr>
+            <tr><td>2026-12-03</td><td>160.87</td><td>1,319.51</td></tr>
+            <tr><td>2026-12-02</td><td>160.95</td><td>1,326.13</td></tr>
+            <tr><td>2026-12-01</td><td>160.46</td><td>1,326.76</td></tr>
+            <tr><td>2026-11-30</td><td>159.74</td><td>1,326.20</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- FX:end -->
     </div>
   </section>
 
@@ -474,5 +521,6 @@
 
 <script src="assets/js/daily-quote.js"></script>
 <script src="assets/js/affiliate.js"></script>
+<script src="assets/js/history.js"></script>
 </body>
 </html>

@@ -5,6 +5,8 @@ on:
     branches:
       - claude/longterm-investor-website-r9eqye
       - main
+  schedule:
+    - cron: "27 23 * * 1-5"
   workflow_dispatch:
 
 permissions:
@@ -25,6 +27,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Refresh Fed releases and exchange rates
+        run: python3 scripts/refresh.py ${{ github.event_name == 'schedule' && '--strict' || '' }}
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
