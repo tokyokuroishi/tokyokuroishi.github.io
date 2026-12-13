@@ -103,3 +103,22 @@ publishes the site to GitHub Pages.
 Educational content only — not investment, tax, or legal advice. Contribution
 limits and tax rules for the US, Japan, and Korea change frequently; verify with
 official sources before acting.
+
+## Data refresh and verification
+
+The market chart uses selected annual percentage changes from Berkshire
+Hathaway's 2025 annual report. Both series are rebased to 100 at the selected
+starting year-end. Update the arrays and end year together when another
+annual report is available. Calculator exports are generated in the browser
+and include year zero, nominal values and inflation-adjusted balances.
+
+The Pages job checks the Federal Reserve's H.10 release and monetary policy
+RSS feed at 23:27 UTC Monday through Friday and during deployment. It writes
+dated tables and official links into the published HTML only. No editor
+credentials or API keys are involved. Articles in briefs.js still require
+editorial review. Scheduled refresh failures leave the previous deployment
+in place. A manual deployment or push can fall back to the bundled snapshots.
+
+To update the snapshots locally, run `python3 scripts/refresh.py --strict`
+with Python 3.10 or later and review the changes in all three languages.
+Run `node scripts/gen-sitemap.js` after adding or moving pages.
