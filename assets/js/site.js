@@ -19,7 +19,11 @@
       var effectiveDark = theme === "dark" ||
         (theme !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
       btn.textContent = effectiveDark ? "☀" : "☾";
-      btn.setAttribute("aria-label", effectiveDark ? "Switch to light theme" : "Switch to dark theme");
+      btn.setAttribute("aria-label", ({
+        ja: ["ダークモードに切り替え", "ライトモードに切り替え"],
+        ko: ["다크 모드로 전환", "라이트 모드로 전환"],
+        en: ["Switch to dark theme", "Switch to light theme"]
+      })[root.lang || "en"][effectiveDark ? 1 : 0]);
     }
   }
 
@@ -44,6 +48,21 @@
     var burger = document.querySelector(".nav-burger");
     var links = document.querySelector(".nav-links");
     if (burger && links) {
+      links.id = "all-sections";
+      burger.setAttribute("aria-controls", links.id);
+      function closeMenu() {
+        links.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+      }
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && links.classList.contains("open")) {
+          closeMenu();
+          burger.focus();
+        }
+      });
+      document.addEventListener("click", function (event) {
+        if (!burger.contains(event.target) && !links.contains(event.target)) closeMenu();
+      });
       burger.addEventListener("click", function () {
         var open = links.classList.toggle("open");
         burger.setAttribute("aria-expanded", open ? "true" : "false");
@@ -56,5 +75,16 @@
       var href = a.getAttribute("href");
       if (href === path) a.setAttribute("aria-current", "page");
     });
+
+    if (links && burger) {
+      var shortcuts = document.createElement("div");
+      shortcuts.className = "shortcuts";
+      ["start", "economy", "markets", "strategy", "tools"].forEach(function (name) {
+        var link = links.querySelector('a[href="' + name + '.html"]');
+        if (link) shortcuts.appendChild(link.cloneNode(true));
+      });
+      links.before(shortcuts);
+      burger.after(links);
+    }
   });
 })();

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>市場ガイド — Long Horizon</title>
-  <meta name="description" content="10〜30年投資家が知っておくべき米国・日本・韓国の株式市場:指数、歴史、為替の影響、各市場の教訓。中国・マレーシアなど新興国市場も短く取り上げます。">
+  <meta name="description" content="米国・日本・韓国の株式市場と為替の影響を解説。バークシャーの株価とS&amp;P 500の配当込みリターンを5年・10年・20年で比較し、ドル円とドルウォンの公表値を確認できます。">
   <link rel="canonical" href="https://tokyokuroishi.github.io/ja/markets.html">
   <link rel="alternate" hreflang="en" href="https://tokyokuroishi.github.io/markets.html">
   <link rel="alternate" hreflang="ja" href="https://tokyokuroishi.github.io/ja/markets.html">
@@ -13,22 +13,23 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Long Horizon">
   <meta property="og:title" content="市場ガイド — Long Horizon">
-  <meta property="og:description" content="10〜30年投資家が知っておくべき米国・日本・韓国の株式市場:指数、歴史、為替の影響、各市場の教訓。中国・マレーシアなど新興国市場も短く取り上げます。">
+  <meta property="og:description" content="米国・日本・韓国の株式市場と為替の影響を解説。バークシャーの株価とS&amp;P 500の配当込みリターンを5年・10年・20年で比較し、ドル円とドルウォンの公表値を確認できます。">
   <meta property="og:url" content="https://tokyokuroishi.github.io/ja/markets.html">
-  <meta property="og:image" content="https://tokyokuroishi.github.io/assets/og.png">
+  <meta property="og:image" content="https://tokyokuroishi.github.io/assets/og-chart.png">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%232a78d6%22/%3E%3Cpath d=%22M7 22 L13 15 L18 18 L25 9%22 stroke=%22%23fff%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="../assets/rising-chart.svg">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/site.js"></script>
   <script src="../assets/js/analytics.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "市場ガイド — Long Horizon", "url": "https://tokyokuroishi.github.io/ja/markets.html", "inLanguage": "ja"}</script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="container">
     <nav class="nav" aria-label="メイン">
-      <a class="brand" href="index.html"><span class="brand-mark">LH</span> Long Horizon</a>
+      <a class="brand" href="index.html"><img class="brand-logo" src="../assets/rising-chart.svg" width="32" height="32" alt=""> Long Horizon</a>
       <ul class="nav-links">
         <li class="nav-sec">はじめに</li>
         <li><a href="start.html">はじめ方</a></li>
@@ -80,6 +81,52 @@
         </blockquote>
         <figcaption>— ベンジャミン・グレアム</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="section" id="chart">
+    <div class="container">
+      <span class="kicker">株価と指数の比較</span>
+      <h2>投資を始める年でどう変わる？</h2>
+      <div class="card history">
+        <div class="periods" role="group" aria-label="年">
+          <button type="button" data-span="5" aria-pressed="false">5年</button>
+          <button type="button" data-span="10" aria-pressed="false">10年</button>
+          <button type="button" data-span="20" aria-pressed="true">20年</button>
+        </div>
+        <div class="series" aria-live="polite">
+          <span>バークシャー・ハサウェイの株価 <b></b></span>
+          <span>S&amp;P 500（配当再投資込み） <b></b></span>
+        </div>
+        <svg aria-hidden="true"></svg>
+        <details>
+          <summary>年末の数値を表で見る</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>年末</th><th>バークシャー・ハサウェイの株価</th><th>S&amp;P 500（配当再投資込み）</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+      <p class="small mt-2">開始年末を100とし、米ドル建ての年間騰落率（公表時に丸めた数値）を複利でつないだ概算です。税金・手数料は考慮していません。個別株と市場全体の値動きは大きく異なることがあります。過去の成績は将来の成果を保証しません。</p>
+      <p class="small">出典 · <a href="https://www.berkshirehathaway.com/2025ar/2025ar.pdf">バークシャー・ハサウェイ 2025年年次報告書</a></p>
+      <!-- FX:start -->
+      <h3 class="mt-3">1米ドルあたりの為替レート</h3>
+      <p class="small">公表日 · 2026-12-07 · <a href="https://www.federalreserve.gov/releases/h10/current/">Federal Reserve H.10</a></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>観測日</th><th>JPY</th><th>KRW</th></tr></thead>
+          <tbody>
+            <tr><td>2026-12-04</td><td>160.55</td><td>1,317.46</td></tr>
+            <tr><td>2026-12-03</td><td>160.87</td><td>1,319.51</td></tr>
+            <tr><td>2026-12-02</td><td>160.95</td><td>1,326.13</td></tr>
+            <tr><td>2026-12-01</td><td>160.46</td><td>1,326.76</td></tr>
+            <tr><td>2026-11-30</td><td>159.74</td><td>1,326.20</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- FX:end -->
     </div>
   </section>
 
@@ -457,5 +504,6 @@
 
 <script src="../assets/js/daily-quote.js"></script>
 <script src="../assets/js/affiliate.js"></script>
+<script src="../assets/js/history.js"></script>
 </body>
 </html>

@@ -15,10 +15,10 @@
   <meta property="og:title" content="Long Horizon — Investing for the next 10 to 30 years">
   <meta property="og:description" content="An educational field guide for long-term investors in the US, Japan, and Korea who plan to hold US stocks for 10, 20, or 30 years.">
   <meta property="og:url" content="https://tokyokuroishi.github.io/">
-  <meta property="og:image" content="https://tokyokuroishi.github.io/assets/og.png">
+  <meta property="og:image" content="https://tokyokuroishi.github.io/assets/og-chart.png">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%232a78d6%22/%3E%3Cpath d=%22M7 22 L13 15 L18 18 L25 9%22 stroke=%22%23fff%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="assets/rising-chart.svg">
   <!-- Search engine verification. Paste the token each console gives you and
        uncomment. Google covers all three languages; Naver matters for /ko/,
        where it carries most of the Korean search traffic Google does not.
@@ -28,13 +28,14 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/site.js"></script>
   <script src="assets/js/analytics.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Long Horizon", "url": "https://tokyokuroishi.github.io/", "inLanguage": "en"}</script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="container">
     <nav class="nav" aria-label="Main">
-      <a class="brand" href="index.html"><span class="brand-mark">LH</span> Long Horizon</a>
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/rising-chart.svg" width="32" height="32" alt=""> Long Horizon</a>
       <ul class="nav-links">
         <li class="nav-sec">Begin</li>
         <li><a href="start.html">Start</a></li>
@@ -73,49 +74,23 @@
     <div class="container hero-grid">
       <div>
         <span class="kicker">For 10, 20 and 30-year investors</span>
-        <h1>Own productive assets.<br>Then let time do the heavy lifting.</h1>
-        <p class="lead">
-          Long Horizon is an educational field guide for people who plan to buy US stocks —
-          from the United States, Japan, or Korea — and hold them for a decade or three.
-          No trading signals, no price targets. Just the principles, mechanics, account
-          structures, and taxes that matter when your holding period is measured in decades.
-        </p>
+        <h1>Own productive assets.<br>Give them time.</h1>
+        <p class="lead">A guide to investing in US stocks for 10, 20 or 30 years. Explore the accounts, taxes and choices that matter to investors in the US, Japan and Korea.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="start.html">Start in one month</a>
-          <a class="btn btn-ghost" href="principles.html">Read the principles</a>
-          <a class="btn btn-ghost" href="tools.html">Compounding calculator</a>
-          <a class="btn btn-ghost" href="economy.html">This week's economy, in three lines</a>
+          <a class="btn btn-primary" href="start.html">Your first month →</a>
+          <a class="btn btn-ghost" href="tools.html">Try the calculator</a>
         </div>
+        <div class="quick"><a href="economy.html">Economy in brief →</a><a href="markets.html#chart">Market charts →</a></div>
       </div>
-      <div class="stat-row" style="grid-template-columns: 1fr;">
-        <div class="stat">
-          <div class="stat-label">S&amp;P 500 long-run average total return</div>
-          <div class="stat-value">≈ 10% / year</div>
-          <div class="stat-note">Nominal, with dividends reinvested, 1926–2024. Past performance is not a promise.</div>
-        </div>
-        <div class="stat">
-          <div class="stat-label">Value of $500/month at 7% for 30 years</div>
-          <div class="stat-value">≈ $585,000</div>
-          <div class="stat-note">Of which only $180,000 is money you put in — the rest is compounding.</div>
-        </div>
-        <div class="stat">
-          <div class="stat-label">Nikkei 225's round trip back to its 1989 peak</div>
-          <div class="stat-value">34 years</div>
-          <div class="stat-note">Why diversification and valuation still matter, even to patient investors.</div>
-        </div>
-      </div>
+      <img src="assets/horizon.svg" width="640" height="470" alt="" fetchpriority="high">
     </div>
   </section>
 
-  <section class="section" id="reading-order" style="padding-top: 34px; padding-bottom: 8px;">
+  <section class="section" id="reading-order">
     <div class="container">
       <span class="kicker">New here?</span>
       <h2>Four pages, in this order</h2>
-      <p>
-        There are thirteen pages on this site and you do not need most of them today. If you are
-        starting from nothing, read these four in order &mdash; about an hour in total &mdash; and
-        skip the rest until a question sends you looking for it.
-      </p>
+      <p>Start with these four guides. Allow about an hour to read them in order.</p>
       <div class="path">
         <a class="path-step" href="principles.html">
           <span class="ps-n"></span>
@@ -143,6 +118,23 @@
         <a href="future.html">Future</a>, <a href="survival.html">Crashes</a>,
         <a href="drawdown.html">Drawdown</a> &mdash; is there for when you want it, not before.
       </p>
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-label">S&amp;P 500 long-run average total return</div>
+          <div class="stat-value">≈ 10% / year</div>
+          <div class="stat-note">Nominal, with dividends reinvested, 1926–2024. Past performance is not a promise.</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Value of $500/month at 7% for 30 years</div>
+          <div class="stat-value">≈ $585,000</div>
+          <div class="stat-note">$180,000 contributed at month-end. Assumes a constant annual return before fees and taxes.</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Nikkei 225's round trip back to its 1989 peak</div>
+          <div class="stat-value">34 years</div>
+          <div class="stat-note">Why diversification and valuation still matter, even to patient investors.</div>
+        </div>
+      </div>
     </div>
   </section>
 

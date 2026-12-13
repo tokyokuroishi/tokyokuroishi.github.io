@@ -24,12 +24,11 @@ function base() {
 /* Pages are whatever exists in all three languages — add a page and it is
    picked up, with no list to remember to update. */
 function pages() {
-  const inRoot = fs.readdirSync(ROOT)
-    .filter((f) => f.endsWith(".html"))
-    .map((f) => f.replace(/\.html$/, ""));
-  const all = inRoot.filter((p) =>
-    LANGS.every((l) => fs.existsSync(path.join(ROOT, l, p + ".html")))
-  );
+  const all = [...new Set(LANGS.flatMap(lang =>
+    fs.readdirSync(path.join(ROOT, lang))
+      .filter(file => file.endsWith(".html"))
+      .map(file => file.slice(0, -5))
+  ))];
   // index first, the rest alphabetical — stable output across runs
   return all.sort((a, b) => (a === "index" ? -1 : b === "index" ? 1 : a.localeCompare(b)));
 }
@@ -53,8 +52,8 @@ function main() {
   const entries = [];
   for (const page of PAGES) {
     for (const lang of LANGS) {
-      const alts = LANGS.map(
-        (l) => `    <xhtml:link rel="alternate" hreflang="${l || "en"}" href="${urlFor(BASE, l, page)}"/>`
+      const alts = [...LANGS, "x-default"].map(
+        (l) => `    <xhtml:link rel="alternate" hreflang="${l || "en"}" href="${urlFor(BASE, l === "x-default" ? "" : l, page)}"/>`
       ).join("\n");
       entries.push(`  <url>\n    <loc>${urlFor(BASE, lang, page)}</loc>\n${alts}\n  </url>`);
     }
