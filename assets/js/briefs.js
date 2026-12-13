@@ -140,6 +140,16 @@
       ja: ["外国人の売り越し", "海外投資家がその国の株を買うより多く売ること。韓国では売却代金をドルに替えるため、KOSPIとウォンの両方を動かします。"],
       ko: ["외국인 순매도", "해외 투자자가 한 나라의 주식을 사는 것보다 더 많이 파는 것. 한국에서는 매도 대금을 달러로 바꾸기 때문에 코스피와 원화를 함께 움직입니다."]
     },
+    "gdp": {
+      en: ["GDP (annualized)", "Gross domestic product: the value of everything an economy produces. Japan and the US usually report quarterly GDP \"annualized\", meaning the quarter's change stretched to a yearly pace, so a 0.2% quarterly fall shows up as roughly 0.8%. First estimates are often revised."],
+      ja: ["GDP(年率換算)", "国内総生産。その国の経済が生み出したモノやサービスの価値の合計です。日本や米国の四半期GDPは「年率換算」で示されることが多く、1四半期の変化が1年続いた場合のペースなので、前期比0.2%減はおよそ年率0.8%減になります。速報値はあとで改定されることがよくあります。"],
+      ko: ["GDP(연율 환산)", "국내총생산. 한 나라 경제가 만들어 낸 상품과 서비스 가치의 합입니다. 일본과 미국의 분기 GDP는 보통 '연율'로 발표되는데, 한 분기의 변화가 1년 내내 이어졌을 때의 속도라서 전 분기 대비 0.2% 감소는 연율 약 0.8% 감소가 됩니다. 속보치는 나중에 수정되는 경우가 많습니다."]
+    },
+    "dot-plot": {
+      en: ["Dot plot", "A chart the US Federal Reserve publishes four times a year, in which each official marks where they expect the policy rate to be at the end of coming years. It shows the committee's thinking, not a promise, and it often turns out wrong."],
+      ja: ["ドット・プロット", "米FRBが年4回公表する図で、当局者一人ひとりが今後数年の年末に政策金利がどこにあると予想するかを点で示します。委員会の考え方を表すもので約束ではなく、外れることもよくあります。"],
+      ko: ["점도표", "미국 연준이 1년에 네 번 공개하는 표로, 위원 각자가 앞으로 몇 년간 연말 기준금리가 어디에 있을지 점으로 찍습니다. 위원회의 생각을 보여줄 뿐 약속이 아니며, 자주 빗나갑니다."]
+    },
     "brent": {
       en: ["Brent crude", "The benchmark price for most of the world's oil, quoted in dollars per barrel. Because oil feeds transport, plastics and power, a jump in Brent shows up in almost every price a few months later."],
       ja: ["ブレント原油", "世界の多くの原油取引の基準となる価格で、1バレルあたりのドルで示されます。原油は輸送・樹脂・電力の元になるため、ブレントが跳ねると数か月後にほぼすべての物価に表れます。"],
