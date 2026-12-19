@@ -21,7 +21,7 @@
 (function () {
   "use strict";
 
-  var UPDATED = "2026-12-06";
+  var UPDATED = "2026-12-09";
 
   var LABEL = {
     en: { updated: "Last updated", source: "Source", why: "Why a long-horizon holder should care", empty: "No entries yet." },
@@ -31,6 +31,40 @@
 
   /* d = date of the statement (YYYY-MM-DD), t = quote, why = this site's reading */
   var VOICES = [
+    {
+      d: "2026-12-09",
+      who: { en: "Hock Tan", ja: "ホック・タン", ko: "혹 탄" },
+      role: { en: "President and CEO, Broadcom", ja: "Broadcom 社長兼CEO", ko: "브로드컴 사장 겸 CEO" },
+      where: { en: "Q4 FY2026 earnings call", ja: "2026年度第4四半期 決算説明会", ko: "FY2026 4분기 실적 발표" },
+      url: "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811",
+      t: {
+        en: "XPU demand has been accelerating, which also drives the growth of our AI networking solutions.",
+        ja: "XPUの需要は加速しており、それが当社のAIネットワーキング製品の成長も押し上げている。",
+        ko: "XPU 수요가 가속하고 있으며, 이것이 당사 AI 네트워킹 솔루션의 성장도 이끌고 있다."
+      },
+      why: {
+        en: "XPUs are the custom AI chips Broadcom designs for a few very large customers, the same business Marvell describes further down. Tan also said that demand from frontier model customers still exceeds what Broadcom can supply. Two custom-chip suppliers saying the same thing in the same fortnight is a stronger signal than either alone, but both depend on the same small set of buyers, so it is one bet seen twice rather than two independent ones.",
+        ja: "XPUは、Broadcomがごく少数の大口顧客向けに設計するカスタムAIチップで、下にあるMarvellの項目と同じ事業です。タン氏は、最先端モデルを開発する顧客の需要がなおBroadcomの供給能力を上回っているとも述べました。カスタムチップの供給元2社が同じ2週間に同じことを言うのは、どちらか1社だけより強いシグナルです。ただし両社とも同じ少数の買い手に依存しているので、独立した2つの賭けではなく、1つの賭けを2回見ているにすぎません。",
+        ko: "XPU는 브로드컴이 소수의 초대형 고객을 위해 설계하는 맞춤형 AI 칩으로, 아래 마벨 항목과 같은 사업입니다. 탄은 프런티어 모델 고객의 수요가 여전히 브로드컴의 공급 능력을 넘어선다고도 말했습니다. 맞춤형 칩 공급사 두 곳이 같은 2주 사이에 같은 말을 한 것은 어느 한 곳보다 강한 신호입니다. 다만 둘 다 같은 소수의 구매자에 기대고 있으므로, 독립된 두 베팅이 아니라 하나의 베팅을 두 번 보는 것입니다."
+      }
+    },
+    {
+      d: "2026-12-09",
+      who: { en: "Dave Zinsner", ja: "デイブ・ジンスナー", ko: "데이브 진스너" },
+      role: { en: "CFO, Intel", ja: "Intel 最高財務責任者", ko: "인텔 최고재무책임자" },
+      where: { en: "Barclays Global Technology Conference", ja: "バークレイズ・グローバル・テクノロジー・カンファレンス", ko: "바클레이즈 글로벌 테크놀로지 콘퍼런스" },
+      url: "https://www.investing.com/news/transcripts/intel-at-barclays-tech-conference-supply-ai-demand-drive-outlook-93CH-5077543",
+      t: {
+        en: "We are seeing significant demand in CPUs again.",
+        ja: "CPUに再び大きな需要が見られる。",
+        ko: "CPU에서 다시 상당한 수요가 나타나고 있다."
+      },
+      why: {
+        en: "For three years the AI story has been about accelerators, with ordinary processors treated as an afterthought. Zinsner tied the renewed CPU demand to AI agents and inference, the stage where trained models are put to work, and said Intel had run down its finished CPU inventory. If that holds, AI spending is starting to spread beyond the few accelerator makers into the wider server, which would make the build-out less dependent on any single chip design.",
+        ja: "この3年間、AIの話題はアクセラレーターが中心で、通常のプロセッサーは脇役扱いでした。ジンスナー氏は、CPU需要の回復をAIエージェントと推論、つまり学習済みモデルを実際に使う段階に結びつけ、IntelのCPU完成品在庫は減り切ったと述べました。これが続くなら、AI支出は少数のアクセラレーターメーカーからサーバー全体へ広がり始めていることになり、構築が特定のチップ設計に依存する度合いは下がります。",
+        ko: "지난 3년간 AI 이야기의 중심은 가속기였고, 일반 프로세서는 뒷전이었습니다. 진스너는 CPU 수요 회복을 AI 에이전트와 추론, 즉 학습된 모델을 실제로 쓰는 단계와 연결했고, 인텔의 CPU 완제품 재고가 바닥났다고 말했습니다. 이것이 지속된다면 AI 지출이 소수의 가속기 업체를 넘어 서버 전체로 퍼지기 시작한 것이고, 그만큼 구축이 특정 칩 설계 하나에 덜 의존하게 됩니다."
+      }
+    },
     {
       d: "2026-12-02",
       who: { en: "Marc Benioff", ja: "マーク・ベニオフ", ko: "마크 베니오프" },
